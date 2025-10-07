@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5292fe34.css",
+    "main.js": "/static/js/main.35b5b5e4.js",
+    "static/js/787.2dcca737.chunk.js": "/static/js/787.2dcca737.chunk.js",
+    "static/media/banner-bg.jpg": "/static/media/banner-bg.ce1bc343d487e0d73b1d.jpg",
+    "static/media/color-sharp2.png": "/static/media/color-sharp2.c87586c6c2f549cb4aa6.png",
+    "static/media/gptreadingbuddy.jpg": "/static/media/gptreadingbuddy.06b7620847792a648f75.jpg",
+    "static/media/threevillage_logo.png": "/static/media/threevillage_logo.68ac2de454bbe62c04e0.png",
+    "index.html": "/index.html",
+    "static/media/nav-github.svg": "/static/media/nav-github.d3c109be9b269596a4b1f95c011ac150.svg",
+    "static/media/nav-linkedin.svg": "/static/media/nav-linkedin.721d5414c26365f117e71d46b6641cb2.svg",
+    "main.5292fe34.css.map": "/static/css/main.5292fe34.css.map",
+    "main.35b5b5e4.js.map": "/static/js/main.35b5b5e4.js.map",
+    "787.2dcca737.chunk.js.map": "/static/js/787.2dcca737.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5292fe34.css",
+    "static/js/main.35b5b5e4.js"
+  ]
+}
